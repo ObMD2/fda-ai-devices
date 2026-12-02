@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Devices Cleared by FDA · MD Intelligence Clinical Tools</title>
+<meta name="description" content="Every AI-enabled medical device authorized by the FDA, updated weekly, with new clearances before the FDA lists them, recalls, adverse event reports and a women's health spotlight.">
+<link rel="icon" type="image/svg+xml" href="https://tools.obmd.com/favicon.svg?v=4">
+<link rel="icon" type="image/png" sizes="32x32" href="https://tools.obmd.com/favicon-32.png?v=4">
+<link rel="apple-touch-icon" href="https://tools.obmd.com/favicon-180.png?v=4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-M0C15X1R84"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-M0C15X1R84');</script>
+<style>
+:root{
+  --ink:#13233F; --navy:#1E3358; --accent:#3949AB; --accent-light:#8C9EFF;
+  --text:#13233F; --muted:#5B7186; --line:#E1E7ED; --line2:#CDD7E0; --surface:#F6F8FA; --white:#FFFFFF;
+  --tag:rgba(57,73,171,.09); --tag-text:#3949AB; --tag2:#EEF1F5; --tag2-text:#5B7186;
+  --warn-bg:#FFF4E5; --warn:#8A4B00; --bad-bg:#FDECEC; --bad:#A12A2A; --good-bg:#E8F5EE; --good:#1D6B45;
+  --serif:'Newsreader', Georgia, serif; --sans:'Inter', -apple-system, 'Helvetica Neue', sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--text);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--ink);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,tr:focus-visible{outline:3px solid var(--accent-light);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:600;letter-spacing:-.02em}
+
+.top{background:var(--ink)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.brand:hover{color:#fff;text-decoration:none}
+.brand .mark{width:40px;height:40px;display:block;flex:0 0 auto}
+.brand-name{display:block;font-weight:600;font-size:20px;letter-spacing:-.015em;line-height:1;color:#fff}
+.brand-name em{font-style:normal;color:var(--accent-light)}
+.brand-sub{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#9DB4C6;margin-top:4px}
+.nav{display:flex;flex-wrap:wrap;gap:4px;font-size:13px;font-weight:500}
+.nav a{color:#B9CBDA;padding:7px 13px;border-radius:7px}
+.nav a:hover{background:rgba(255,255,255,.09);color:#fff;text-decoration:none}
+
+.hero{background:var(--surface);border-bottom:1px solid var(--line)}
+.hero .wrap{padding-top:44px;padding-bottom:32px}
+.eyebrow{margin:0 0 10px;font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.hero h1{margin:0;font-size:42px;line-height:1.1}
+.hero .sub{margin:12px 0 0;font-size:17px;color:var(--muted);max-width:760px}
+.fresh{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.fresh span{font-size:13px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--muted)}
+.fresh b{color:var(--ink);font-weight:600}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:28px 0 8px}
+.stat{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--white)}
+.stat .n{font-family:var(--serif);font-size:34px;font-weight:600;color:var(--ink);line-height:1.1}
+.stat .l{font-size:14px;color:var(--muted);margin-top:4px}
+.stat button{all:unset;cursor:pointer;color:var(--accent);font-size:13px;font-weight:600;margin-top:8px;display:inline-block}
+.stat button:hover{text-decoration:underline}
+
+.tabs{display:flex;flex-wrap:wrap;gap:4px;padding:4px;background:var(--surface);border:1px solid var(--line);border-radius:999px;margin:24px 0 20px;width:max-content;max-width:100%}
+.tabs button{min-height:42px;padding:0 18px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.panel[hidden]{display:none}
+
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:14px}
+.filters label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.filters input[type=search],.filters select{height:42px;border:1.5px solid var(--line2);border-radius:10px;padding:0 12px;font:inherit;font-size:14.5px;color:var(--text);background:var(--white)}
+.filters input[type=search]{width:280px}
+.filters .chk{flex-direction:row;align-items:center;gap:8px;height:42px;font-size:14px;color:var(--text)}
+.btn{height:42px;padding:0 16px;border:1px solid var(--line2);border-radius:10px;background:var(--white);font:inherit;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.count{font-size:14px;color:var(--muted);margin:4px 0 10px}
+
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:10px 10px;border-bottom:1.5px solid var(--line2);white-space:nowrap}
+th button{all:unset;cursor:pointer}
+th button:hover{color:var(--ink)}
+td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--surface)}
+td.dev{font-weight:600;color:var(--ink)}
+td.dev small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+td.nowrap{white-space:nowrap}
+.pill{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.p-listed{background:var(--tag);color:var(--tag-text)}
+.p-cand{background:var(--warn-bg);color:var(--warn)}
+.p-recall{background:var(--bad-bg);color:var(--bad)}
+.p-wh{background:var(--good-bg);color:var(--good)}
+.pager{display:flex;gap:8px;align-items:center;justify-content:center;margin:18px 0}
+.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed var(--line2);border-radius:12px}
+
+.chartbox{border:1px solid var(--line);border-radius:12px;padding:18px 18px 8px;margin:8px 0 24px}
+.chartbox h3{margin:0 0 2px;font-size:20px}
+.chartbox .cap{margin:0 0 10px;font-size:13.5px;color:var(--muted)}
+.chartbox svg{display:block;width:100%;height:auto}
+.chartbox .bar{fill:var(--accent)}
+.chartbox .bar.cand{fill:none;stroke:var(--accent);stroke-width:1.5;stroke-dasharray:3 2}
+.chartbox .hit:hover + .bar,.chartbox .bar:hover{opacity:.8}
+.axis text{font-size:11px;fill:var(--muted);font-family:var(--sans)}
+.grid line{stroke:var(--line);stroke-width:1}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;padding:7px 10px;border-radius:8px;z-index:50;display:none;max-width:260px}
+details.tbl{margin:4px 0 6px;font-size:14px}
+details.tbl summary{cursor:pointer;color:var(--accent);font-weight:600}
+details.tbl table{font-size:13px;max-width:420px}
+details.tbl td,details.tbl th{padding:4px 8px}
+
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-bottom:24px}
+.mini{border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.mini h3{margin:0 0 10px;font-size:18px}
+.mini ol{margin:0;padding-left:20px;font-size:14px}
+.mini li{margin:3px 0}
+.mini .r{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:4px 0;border-bottom:1px solid var(--line)}
+.mini .r:last-child{border-bottom:0}
+
+dialog{border:0;border-radius:16px;padding:0;max-width:760px;width:calc(100% - 32px);box-shadow:0 20px 60px rgba(19,35,63,.3);color:var(--text)}
+dialog::backdrop{background:rgba(19,35,63,.45)}
+.dlg-h{padding:22px 24px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--white)}
+.dlg-h h2{margin:0 36px 6px 0;font-size:26px;line-height:1.2}
+.dlg-h .co{color:var(--muted);font-size:15px}
+.dlg-x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--white);font-size:22px;line-height:1;cursor:pointer;color:var(--ink)}
+.dlg-b{padding:16px 24px 24px}
+.dlg-b h3{font-size:17px;margin:20px 0 8px}
+.kv{display:grid;grid-template-columns:170px 1fr;gap:6px 14px;font-size:14.5px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0}
+.note{font-size:13.5px;color:var(--muted);background:var(--surface);border-radius:10px;padding:10px 12px;margin:8px 0}
+.note.warn{background:var(--warn-bg);color:var(--warn)}
+.recall{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:14px}
+.recall .rh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:4px;font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.links a{border:1px solid var(--line2);border-radius:8px;padding:7px 12px;font-size:14px;font-weight:600}
+.links a:hover{border-color:var(--accent);text-decoration:none}
+
+.about{max-width:820px;font-size:15.5px}
+.about h3{font-size:21px;margin:26px 0 8px}
+.about p,.about li{color:var(--text)}
+
+.sources{border-top:1px solid var(--line);margin-top:48px;padding-top:24px}
+.sources h2{font-size:22px;margin:0 0 10px}
+.sources ol{font-size:14px;color:var(--muted);padding-left:20px}
+.sources li{margin:6px 0}
+
+footer{margin-top:56px;background:var(--ink);color:#D3DCE6;font-size:14px}
+footer .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;padding-top:36px;padding-bottom:24px}
+footer .fgrid div{display:flex;flex-direction:column;gap:6px}
+footer .h{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#9DB4C6;font-weight:600}
+footer a{color:#D3DCE6}
+footer .fine{border-top:1px solid rgba(255,255,255,.12);padding-top:16px;padding-bottom:28px;font-size:12.5px;color:#9DB4C6}
+
+@media (max-width:760px){
+  .hero h1{font-size:32px}
+  .filters input[type=search]{width:100%}
+  .filters label{flex:1 1 140px}
+  .hide-m{display:none}
+  .kv{grid-template-columns:1fr}
+  .kv dt{margin-top:6px}
+}
+@media print{.top,.tabs,.filters,.pager,footer{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="https://tools.obmd.com/" aria-label="MD Intelligence Clinical Tools, home">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M18 24H30M16 6H32M16 42H32" fill="none" stroke="#C9A24A" stroke-width="3" stroke-linecap="round"/><path d="M34 24C34 30 14 38 14 44" fill="none" stroke="#F2F4F7" stroke-width="4.6" stroke-linecap="round"/><path d="M34 4C34 10 14 18 14 24" fill="none" stroke="#8FCBD1" stroke-width="4.6" stroke-linecap="round"/><path d="M14 24C14 30 34 38 34 44" fill="none" stroke="#8FCBD1" stroke-width="4.6" stroke-linecap="round"/><path d="M14 4C14 10 34 18 34 24" fill="none" stroke="#F2F4F7" stroke-width="4.6" stroke-linecap="round"/></svg>
+      <span><span class="brand-name">MD <em>Intelligence</em></span><span class="brand-sub">Clinical Tools</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="https://tools.obmd.com/all/">All tools</a>
+      <a href="https://tools.obmd.com/courses">Courses</a>
+      <a href="https://tools.obmd.com/liveevidence/">LiveEvidence</a>
+      <a href="https://tools.obmd.com/method">Our method</a>
+      <a href="https://tools.obmd.com/oi-info">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">For clinicians · Updated every week · Free</p>
+    <h1>AI Devices Cleared by FDA</h1>
+    <p class="sub">Every AI-enabled medical device the FDA has authorized, plus new clearances the FDA has not yet added to its list. Each device shows its recalls, adverse event reports and the FDA's own records.</p>
+    <div class="fresh" id="fresh" aria-live="polite"><span>Loading the latest data…</span></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="stats" id="stats"></div>
+
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button role="tab" aria-selected="true" aria-controls="p-all" id="t-all">All devices</button>
+    <button role="tab" aria-selected="false" aria-controls="p-new" id="t-new">New</button>
+    <button role="tab" aria-selected="false" aria-controls="p-wh" id="t-wh">Women's health</button>
+    <button role="tab" aria-selected="false" aria-controls="p-trends" id="t-trends">Trends</button>
+    <button role="tab" aria-selected="false" aria-controls="p-about" id="t-about">About the data</button>
+  </div>
+
+  <!-- ALL DEVICES -->
+  <section class="panel" id="p-all" role="tabpanel" aria-labelledby="t-all">
+    <form class="filters" id="filters" onsubmit="return false">
+      <label>Search<input type="search" id="f-q" placeholder="Device, company, product code"></label>
+      <label>Status<select id="f-status">
+        <option value="">All</option>
+        <option value="listed">On the FDA AI list</option>
+        <option value="candidate">New, pending FDA listing</option>
+      </select></label>
+      <label>Specialty<select id="f-panel"><option value="">All specialties</option></select></label>
+      <label>Pathway<select id="f-path"><option value="">All</option><option>510(k)</option><option>De Novo</option><option>PMA</option></select></label>
+      <label>From<select id="f-from"></select></label>
+      <label>To<select id="f-to"></select></label>
+      <label class="chk"><input type="checkbox" id="f-recall"> Recalled only</label>
+      <button type="button" class="btn" id="f-clear">Clear</button>
+      <button type="button" class="btn" id="f-csv">Download CSV</button>
+    </form>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div style="overflow-x:auto">
+      <table>
+        <thead><tr>
+          <th><button data-sort="date">Decision date</button></th>
+          <th><button data-sort="name">Device</button></th>
+          <th class="hide-m"><button data-sort="panel">Specialty</button></th>
+          <th class="hide-m"><button data-sort="path">Pathway</button></th>
+          <th>Status</th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div class="pager" id="pager"></div>
+  </section>
+
+  <!-- NEW -->
+  <section class="panel" id="p-new" role="tabpanel" aria-labelledby="t-new" hidden>
+    <div id="newWeek"></div>
+    <h2 style="font-size:26px;margin:20px 0 4px">Newly cleared, pending FDA listing</h2>
+    <p class="count" id="candNote"></p>
+    <div style="overflow-x:auto"><table><thead><tr><th>Decision date</th><th>Device</th><th class="hide-m">Specialty</th><th>Why flagged</th></tr></thead><tbody id="candRows"></tbody></table></div>
+  </section>
+
+  <!-- WOMEN'S HEALTH -->
+  <section class="panel" id="p-wh" role="tabpanel" aria-labelledby="t-wh" hidden>
+    <h2 style="font-size:26px;margin:0 0 4px">Women's health spotlight</h2>
+    <p class="count">AI devices for obstetrics, gynecology, fertility and breast care, chosen and reviewed by Amos Grünebaum, MD. Many are reviewed by FDA under radiology, so the FDA's own specialty label misses them.</p>
+    <div id="whBody"></div>
+  </section>
+
+  <!-- TRENDS -->
+  <section class="panel" id="p-trends" role="tabpanel" aria-labelledby="t-trends" hidden>
+    <div class="chartbox">
+      <h3>AI devices authorized per year</h3>
+      <p class="cap" id="chartCap"></p>
+      <div id="chart"></div>
+      <details class="tbl"><summary>Show the numbers as a table</summary><div id="chartTable"></div></details>
+    </div>
+    <div class="split">
+      <div class="mini"><h3>By specialty</h3><div id="bySpec"></div></div>
+      <div class="mini"><h3>By pathway</h3><div id="byPath"></div></div>
+      <div class="mini"><h3>Companies with the most devices</h3><ol id="byCo"></ol></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="panel about" id="p-about" role="tabpanel" aria-labelledby="t-about" hidden>
+    <h3>What this tool adds to the FDA list</h3>
+    <p>The FDA publishes a list of AI-enabled devices it has authorized. That list is updated only every few months and says it is not complete. This tool checks every week and adds three things: devices cleared since the FDA's last update that are likely to use AI, each device's recalls, and adverse event reports for its device type.</p>
+    <h3>How "new, pending FDA listing" devices are found</h3>
+    <p>Each week the tool reads every new 510(k), De Novo and PMA decision from openFDA. It flags a new decision when either is true:</p>
+    <ul>
+      <li>at least half of all devices ever cleared under the same FDA product code are on the FDA AI list (and at least 3 are), or</li>
+      <li>the device name says AI, artificial intelligence, deep learning or machine learning.</li>
+    </ul>
+    <p>These devices are marked as pending until the FDA adds them to its list. Some will turn out not to use AI. When the FDA confirms a device, its label changes to "On the FDA AI list."</p>
+    <h3>Recalls</h3>
+    <p>Recalls are matched by the device's exact submission number (for example K253628) in the FDA recall database, so a recall shown belongs to that clearance. A recall of an earlier version cleared under a different number is not shown.</p>
+    <h3>Adverse event reports</h3>
+    <p>Reports in FDA's MAUDE database rarely name the clearance number, so the tool counts reports for the whole device type (product code), not for the single device. Counts are shown only for product codes where most devices are AI devices; broad codes that also cover many devices without AI are left out. A report does not prove the device caused the event, and reporting is incomplete. Use the counts as a prompt to look further, never as a rate.</p>
+    <h3>Women's health spotlight</h3>
+    <p>Devices are added to the spotlight by hand after review by Dr. Grünebaum. Each spotlight entry has a plain-language summary written from the FDA's own decision summary, with a link to it.</p>
+    <h3>Limits</h3>
+    <p>FDA authorization means a device met the requirements of its regulatory pathway. It does not mean the device improves patient outcomes. This tool is for education and clinical reference only and is never medical advice. openFDA states that its data should be assumed unvalidated and not used alone for clinical decisions.</p>
+  </section>
+
+  <section class="sources" aria-labelledby="src-h">
+    <h2 id="src-h">Source publications and data</h2>
+    <ol>
+      <li>U.S. Food and Drug Administration. Artificial Intelligence-Enabled Medical Devices list. <a href="https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices">fda.gov</a>.</li>
+      <li>U.S. Food and Drug Administration. openFDA device datasets: 510(k), PMA, recall, enforcement, classification and adverse events (MAUDE). <a href="https://open.fda.gov/apis/device/">open.fda.gov</a>.</li>
+      <li>U.S. Food and Drug Administration. Medical Device Recalls database. <a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm">accessdata.fda.gov</a>.</li>
+    </ol>
+  </section>
+</div>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-h"><h2 id="dlg-title"></h2><div class="co" id="dlg-co"></div>
+    <button class="dlg-x" id="dlg-x" aria-label="Close">×</button></div>
+  <div class="dlg-b" id="dlg-b"></div>
+</dialog>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><span style="font-family:var(--serif);font-size:19px;font-weight:700;color:#fff">MD Intelligence</span><span>Amos Grünebaum, MD</span><a href="https://obmd.com" style="color:var(--accent-light)">obmd.com</a></div>
+    <div><span class="h">Explore</span><a href="https://tools.obmd.com/all/">All tools</a><a href="https://tools.obmd.com/all/?for=C">For clinicians</a><a href="https://tools.obmd.com/courses">Courses</a><a href="https://tools.obmd.com/liveevidence/">LiveEvidence</a><a href="https://aim4med.com/misinfographic/">MisInfoGraphics</a></div>
+    <div><span class="h">About</span><a href="https://tools.obmd.com/method">Our method</a><a href="https://tools.obmd.com/oi-info">About and contact</a><a href="https://tools.obmd.com/disclaimer">Disclaimer</a></div>
+  </div>
+  <div class="wrap fine">All tools are for education and clinical reference only. They are never medical advice and do not replace clinical judgment. No personal data is collected or stored. © 2026 Amos Grünebaum, MD. Structured Collaboration™ and SC Coding©.</div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var p = location.pathname;
+  if (!p.endsWith('/')) p = /\.[a-z]+$/i.test(p) ? p.replace(/[^/]*$/, '') : p + '/';
+  var DATA = p + 'data/';
+  var D = [], META = {}, CHANGES = [], MAUDE = {}, view = [], page = 0, PER = 50, sortKey = 'date', sortDir = -1;
+  var $ = function(id){ return document.getElementById(id); };
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function fd(s){ if(!s) return ''; var a=s.split('-'); return MON[+a[1]-1]+' '+(+a[2])+', '+a[0]; }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function n(x){ return Number(x).toLocaleString('en-US'); }
+  function get(f){ return fetch(DATA + f, {cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error(f); return r.json(); }); }
+
+  Promise.all([get('devices.json'), get('meta.json'), get('changes.json').catch(function(){return [];}), get('maude.json').catch(function(){return {};})])
+  .then(function(r){ D=r[0].map(function(d){ d.name=d.name.replace(/\s*;\s*/g,'; '); return d; }); META=r[1]; CHANGES=r[2]; MAUDE=r[3]; init(); })
+  .catch(function(){ $('fresh').innerHTML='<span>The data could not be loaded. Please reload the page.</span>'; });
+
+  function statusPill(d){
+    return d.status==='listed' ? '<span class="pill p-listed">On FDA AI list</span>' : '<span class="pill p-cand">New, pending FDA listing</span>';
+  }
+
+  function init(){
+    $('fresh').innerHTML =
+      '<span>Checked <b>'+fd(META.checked)+'</b></span>'+
+      '<span>FDA AI list last updated <b>'+fd(META.fdaListCurrentAsOf)+'</b> (newest device '+fd(META.fdaListLatestDecision)+')</span>'+
+      '<span>New FDA decisions read through <b>'+fd(META.openfda510kLatestDecision)+'</b></span>';
+    var rec = D.filter(function(d){return d.recalls&&d.recalls.length;}).length;
+    var wh = D.filter(function(d){return d.wh;}).length;
+    $('stats').innerHTML =
+      stat(META.fdaListCount, 'devices on the FDA AI list', '') +
+      stat(META.candidateCount, 'newly cleared, pending FDA listing', 'new') +
+      stat(rec, 'devices with at least one recall', 'recall') +
+      stat(wh, "women's health devices in the spotlight", 'wh');
+    $('stats').addEventListener('click', function(e){
+      var b=e.target.closest('button'); if(!b) return;
+      var a=b.dataset.go;
+      if(a==='new') tab('t-new');
+      else if(a==='wh') tab('t-wh');
+      else if(a==='recall'){ clearF(); $('f-recall').checked=true; tab('t-all'); apply(); }
+    });
+
+    var panels = {}; D.forEach(function(d){ panels[d.panel]=(panels[d.panel]||0)+1; });
+    Object.keys(panels).sort().forEach(function(k){ $('f-panel').insertAdjacentHTML('beforeend','<option>'+esc(k)+'</option>'); });
+    var yrs = D.map(function(d){return +d.date.slice(0,4);}), y0=Math.min.apply(null,yrs), y1=Math.max.apply(null,yrs);
+    for (var y=y0;y<=y1;y++){ $('f-from').insertAdjacentHTML('beforeend','<option>'+y+'</option>'); $('f-to').insertAdjacentHTML('afterbegin','<option>'+y+'</option>'); }
+    $('f-from').value=y0; $('f-to').value=y1;
+
+    ['f-q','f-status','f-panel','f-path','f-from','f-to','f-recall'].forEach(function(id){ $(id).addEventListener('input', function(){ page=0; apply(); }); });
+    $('f-clear').onclick=function(){ clearF(); apply(); };
+    $('f-csv').onclick=csv;
+    document.querySelectorAll('th button[data-sort]').forEach(function(b){ b.onclick=function(){ var k=b.dataset.sort; sortDir = sortKey===k ? -sortDir : (k==='date'?-1:1); sortKey=k; apply(); }; });
+    $('rows').addEventListener('click', rowClick); $('rows').addEventListener('keydown', rowKey);
+    $('candRows').addEventListener('click', rowClick); $('candRows').addEventListener('keydown', rowKey);
+    $('whBody').addEventListener('click', rowClick); $('whBody').addEventListener('keydown', rowKey);
+    document.querySelectorAll('[role=tab]').forEach(function(t){ t.onclick=function(){ tab(t.id); }; });
+    $('dlg-x').onclick=function(){ $('dlg').close(); };
+    $('dlg').addEventListener('click', function(e){ if(e.target===$('dlg')) $('dlg').close(); });
+
+    var q = new URLSearchParams(location.search);
+    if (q.get('q')) $('f-q').value=q.get('q');
+    apply(); buildNew(); buildWH(); buildTrends();
+    if (q.get('view')) tab('t-'+q.get('view'));
+    if (q.get('device')) { var d=D.find(function(x){return x.id===q.get('device');}); if(d) open(d); }
+  }
+
+  function stat(v,l,go){ return '<div class="stat"><div class="n">'+n(v)+'</div><div class="l">'+l+'</div>'+(go?'<button type="button" data-go="'+go+'">Show</button>':'')+'</div>'; }
+  function clearF(){ $('f-q').value=''; $('f-status').value=''; $('f-panel').value=''; $('f-path').value=''; $('f-from').selectedIndex=0; $('f-to').selectedIndex=0; $('f-recall').checked=false; page=0; }
+
+  function tab(id){
+    document.querySelectorAll('[role=tab]').forEach(function(t){
+      var on=t.id===id; t.setAttribute('aria-selected', on); $(t.getAttribute('aria-controls')).hidden=!on;
+    });
+  }
+
+  function apply(){
+    var q=$('f-q').value.trim().toLowerCase(), st=$('f-status').value, pa=$('f-panel').value, pw=$('f-path').value,
+        fr=+$('f-from').value, to=+$('f-to').value, rc=$('f-recall').checked;
+    view = D.filter(function(d){
+      var y=+d.date.slice(0,4);
+      if (st && d.status!==st) return false;
+      if (pa && d.panel!==pa) return false;
+      if (pw && d.path!==pw) return false;
+      if (y<fr || y>to) return false;
+      if (rc && !(d.recalls&&d.recalls.length)) return false;
+      if (q && (d.name+' '+d.company+' '+d.code+' '+d.id+' '+(d.codeName||'')).toLowerCase().indexOf(q)<0) return false;
+      return true;
+    });
+    view.sort(function(a,b){ var x=a[sortKey]||'', y=b[sortKey]||''; return (x<y?-1:x>y?1:0)*sortDir || (a.date<b.date?1:-1); });
+    $('count').textContent = n(view.length)+' device'+(view.length===1?'':'s')+' shown';
+    render();
+  }
+
+  function row(d){
+    var r = d.recalls&&d.recalls.length ? ' <span class="pill p-recall">'+d.recalls.length+' recall'+(d.recalls.length>1?'s':'')+'</span>' : '';
+    var w = d.wh ? ' <span class="pill p-wh">Women’s health</span>' : '';
+    return '<tr tabindex="0" data-id="'+esc(d.id)+'"><td class="nowrap">'+fd(d.date)+'</td><td class="dev">'+esc(d.name)+'<small>'+esc(d.company)+'</small></td><td class="hide-m">'+esc(d.panel)+'</td><td class="hide-m">'+d.path+'</td><td>'+statusPill(d)+r+w+'</td></tr>';
+  }
+
+  function render(){
+    var pages=Math.max(1,Math.ceil(view.length/PER)); page=Math.min(page,pages-1);
+    var s=view.slice(page*PER,(page+1)*PER);
+    $('rows').innerHTML = s.length ? s.map(row).join('') : '<tr><td colspan="5"><div class="empty">No devices match these filters.</div></td></tr>';
+    $('pager').innerHTML = pages>1 ? '<button class="btn" id="pv"'+(page===0?' disabled':'')+'>Previous</button><span class="count" style="margin:0">Page '+(page+1)+' of '+pages+'</span><button class="btn" id="nx"'+(page>=pages-1?' disabled':'')+'>Next</button>' : '';
+    if (pages>1){ $('pv').onclick=function(){page--;render();}; $('nx').onclick=function(){page++;render();}; }
+  }
+
+  function rowClick(e){ var tr=e.target.closest('tr[data-id]'); if(!tr) return; var d=D.find(function(x){return x.id===tr.dataset.id;}); if(d) open(d); }
+  function rowKey(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); rowClick(e); } }
+
+  function open(d){
+    $('dlg-title').textContent=d.name;
+    $('dlg-co').textContent=d.company;
+    var h='';
+    if (d.status==='candidate'){
+      h+='<p class="note warn"><b>New, pending FDA listing.</b> FDA cleared this device on '+fd(d.date)+', after the FDA last updated its AI list. It is flagged because '+d.why.map(esc).join(', and ')+'. The FDA has not yet confirmed that it uses AI.</p>';
+    }
+    if (d.summary){ h+='<h3>What it does</h3><p>'+esc(d.summary.text)+'</p><p class="note">Written from the FDA decision summary'+(d.summary.reviewed?', reviewed '+fd(d.summary.reviewed):'')+'.</p>'; }
+    h+='<dl class="kv">'+
+      '<dt>FDA decision</dt><dd>'+fd(d.date)+'</dd>'+
+      '<dt>Submission number</dt><dd>'+esc(d.id)+'</dd>'+
+      '<dt>Pathway</dt><dd>'+d.path+'</dd>'+
+      '<dt>Specialty (FDA panel)</dt><dd>'+esc(d.panel)+'</dd>'+
+      '<dt>Product code</dt><dd>'+esc(d.code)+(d.codeName?' · '+esc(d.codeName):'')+'</dd>'+
+      '<dt>Status</dt><dd>'+statusPill(d)+'</dd>'+
+      (d.firstSeen && d.firstSeen>META.trackingSince ? '<dt>First seen here</dt><dd>'+fd(d.firstSeen)+'</dd>' : '')+
+      '</dl>';
+    h+='<div class="links"><a href="'+d.fda+'" target="_blank" rel="noopener">FDA database record</a><a href="'+d.pdf+'" target="_blank" rel="noopener">FDA decision summary (PDF)</a>'+
+       '<a href="https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent('"'+d.name.split(/[,(;]/)[0].trim()+'"')+'" target="_blank" rel="noopener">Search PubMed</a></div>';
+
+    h+='<h3>Recalls of this clearance</h3>';
+    if (d.recalls&&d.recalls.length){
+      d.recalls.forEach(function(r){
+        h+='<div class="recall"><div class="rh"><span class="pill p-recall">'+esc(r['class']||'Recall')+'</span>'+fd(r.date)+' · '+esc(r.status||'')+'</div>'+
+           esc(r.reason)+(r.root?'<div class="count" style="margin:6px 0 0">Cause: '+esc(r.root)+'</div>':'')+
+           '<div class="links"><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id='+esc(r.rid)+'" target="_blank" rel="noopener">FDA recall record '+esc(r.num)+'</a></div></div>';
+      });
+    } else h+='<p class="count">None found in the FDA recall database under '+esc(d.id)+'.</p>';
+
+    var m=MAUDE[d.code]||{}, tot=0; Object.keys(m).forEach(function(k){tot+=m[k];});
+    var aiCode=(META.denseCodes||[]).indexOf(d.code)>=0;
+    h+='<h3>Adverse event reports for this device type</h3>';
+    if (!aiCode){
+      h+='<p class="count">Product code '+esc(d.code)+' also covers many devices without AI, so its report counts would not describe AI devices and are not shown.</p>';
+    } else if (tot){
+      h+='<p>'+n(tot)+' MAUDE report'+(tot>1?'s':'')+' for product code '+esc(d.code)+': '+Object.keys(m).sort(function(a,b){return m[b]-m[a];}).map(function(k){return esc(k||'type not stated')+' '+n(m[k]);}).join(', ')+'.</p>'+
+         '<p class="note">These counts cover every device with product code '+esc(d.code)+', not only this one. A report does not prove the device caused the event, and many events are never reported.</p>';
+    } else h+='<p class="count">No MAUDE reports found for product code '+esc(d.code)+'.</p>';
+    h+='<div class="links"><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/search.cfm" target="_blank" rel="noopener">Search MAUDE</a></div>';
+    $('dlg-b').innerHTML=h;
+    $('dlg').showModal();
+    if (window.gtag) gtag('event','view_device',{device_id:d.id});
+  }
+
+  function csv(){
+    var cols=['date','id','name','company','panel','path','code','status','recalls'];
+    var out=[cols.join(',')].concat(view.map(function(d){ return cols.map(function(c){ var v=c==='recalls'?(d.recalls||[]).length:d[c]; return '"'+String(v==null?'':v).replace(/"/g,'""')+'"'; }).join(','); }));
+    var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([out.join('\n')],{type:'text/csv'}));
+    a.download='fda-ai-devices-'+META.checked+'.csv'; a.click();
+  }
+
+  function buildNew(){
+    var c=D.filter(function(d){return d.status==='candidate';}).sort(function(a,b){return a.date<b.date?1:-1;});
+    $('candNote').textContent = n(c.length)+' devices cleared between '+fd(META.fdaListLatestDecision)+' and '+fd(META.openfda510kLatestDecision)+' that are likely to use AI. Open a device to see why it was flagged.';
+    $('candRows').innerHTML = c.map(function(d){ return '<tr tabindex="0" data-id="'+esc(d.id)+'"><td class="nowrap">'+fd(d.date)+'</td><td class="dev">'+esc(d.name)+'<small>'+esc(d.company)+'</small></td><td class="hide-m">'+esc(d.panel)+'</td><td style="font-size:13.5px;color:var(--muted)">'+esc(d.why[0])+'</td></tr>'; }).join('');
+    var h='<h2 style="font-size:26px;margin:0 0 4px">What changed this week</h2>';
+    var last=CHANGES.length?CHANGES[CHANGES.length-1]:null;
+    if (!last){ h+='<p class="count">Weekly tracking began on '+fd(META.trackingSince||META.checked)+'. Changes will appear here after the next weekly check.</p>'; }
+    else {
+      h+='<p class="count">Week of '+fd(last.date)+'</p><div class="split">';
+      h+=chg('Added to the FDA AI list', last.newListed.concat(last.promoted));
+      h+=chg('Newly cleared, pending FDA listing', last.newCandidates);
+      h+=chg('New recalls', last.newRecalls.map(function(x){return x.id;}));
+      h+='</div>';
+    }
+    $('newWeek').innerHTML=h;
+    $('newWeek').addEventListener('click', rowClick);
+  }
+  function chg(t, ids){
+    var items=ids.map(function(id){return D.find(function(d){return d.id===id;});}).filter(Boolean);
+    return '<div class="mini"><h3>'+t+' ('+items.length+')</h3>'+(items.length?'<table><tbody>'+items.slice(0,15).map(function(d){return '<tr tabindex="0" data-id="'+esc(d.id)+'"><td class="dev">'+esc(d.name)+'<small>'+esc(d.company)+'</small></td></tr>';}).join('')+'</tbody></table>'+(items.length>15?'<p class="count">and '+(items.length-15)+' more</p>':''):'<p class="count">None this week.</p>')+'</div>';
+  }
+
+  function buildWH(){
+    var w=D.filter(function(d){return d.wh;});
+    if (!w.length){ $('whBody').innerHTML='<div class="empty">The women’s health spotlight is being reviewed and will appear here soon.</div>'; return; }
+    var groups={}; w.forEach(function(d){ (groups[d.wh]=groups[d.wh]||[]).push(d); });
+    $('whBody').innerHTML = Object.keys(groups).sort().map(function(g){
+      return '<h3 style="font-size:21px;margin:22px 0 6px">'+esc(g)+' ('+groups[g].length+')</h3><div style="overflow-x:auto"><table><tbody>'+groups[g].sort(function(a,b){return a.date<b.date?1:-1;}).map(row).join('')+'</tbody></table></div>';
+    }).join('');
+  }
+
+  function buildTrends(){
+    var by={}, cand={};
+    D.forEach(function(d){ var y=d.date.slice(0,4); if(d.status==='listed') by[y]=(by[y]||0)+1; else cand[y]=(cand[y]||0)+1; });
+    var ys=Object.keys(by).concat(Object.keys(cand)).filter(function(v,i,a){return a.indexOf(v)===i;}).sort();
+    var max=Math.max.apply(null, ys.map(function(y){return (by[y]||0)+(cand[y]||0);}));
+    var W=900,H=300,L=40,B=26,T=10,bw=(W-L-10)/ys.length, sc=function(v){return (H-B-T)*v/max;};
+    var step = max>200?100:max>50?25:10, g='', bars='';
+    for (var v=0; v<=max; v+=step){ var yy=H-B-sc(v); g+='<line x1="'+L+'" x2="'+(W-6)+'" y1="'+yy+'" y2="'+yy+'"/><text x="'+(L-6)+'" y="'+(yy+4)+'" text-anchor="end">'+v+'</text>'; }
+    ys.forEach(function(y,i){
+      var a=by[y]||0, c=cand[y]||0, x=L+i*bw+bw*0.15, w=bw*0.7, h1=sc(a), h2=sc(c);
+      var tip=y+': '+a+' on the FDA AI list'+(c?', '+c+' pending FDA listing':'');
+      if (a) bars+='<rect class="bar" x="'+x+'" y="'+(H-B-h1)+'" width="'+w+'" height="'+h1+'" rx="2" data-tip="'+tip+'"/>';
+      if (c) bars+='<rect class="bar cand" x="'+x+'" y="'+(H-B-h1-h2-2)+'" width="'+w+'" height="'+h2+'" rx="2" data-tip="'+tip+'"/>';
+      bars+='<rect x="'+(L+i*bw)+'" y="'+T+'" width="'+bw+'" height="'+(H-B-T)+'" fill="transparent" data-tip="'+tip+'"/>';
+      if (ys.length<20 || i%2===(ys.length-1)%2) bars+='<text x="'+(x+w/2)+'" y="'+(H-8)+'" text-anchor="middle">'+y+'</text>';
+    });
+    $('chart').innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Bar chart of AI devices authorized per year"><g class="grid axis">'+g+'</g><g class="axis">'+bars+'</g></svg>';
+    $('chartCap').textContent='Solid bars: devices on the FDA AI list. Dashed outline: newly cleared devices pending FDA listing. The current year is incomplete.';
+    var tip=$('tip');
+    $('chart').addEventListener('mousemove',function(e){ var t=e.target.getAttribute&&e.target.getAttribute('data-tip'); if(!t){tip.style.display='none';return;} tip.textContent=t; tip.style.display='block'; tip.style.left=(e.clientX+12)+'px'; tip.style.top=(e.clientY-36)+'px'; });
+    $('chart').addEventListener('mouseleave',function(){ tip.style.display='none'; });
+    $('chartTable').innerHTML='<table><thead><tr><th>Year</th><th>On FDA list</th><th>Pending</th></tr></thead><tbody>'+ys.map(function(y){return '<tr><td>'+y+'</td><td>'+(by[y]||0)+'</td><td>'+(cand[y]||0)+'</td></tr>';}).join('')+'</tbody></table>';
+
+    function tally(key){ var t={}; D.forEach(function(d){ if(d.status==='listed') t[d[key]]=(t[d[key]]||0)+1; }); return Object.keys(t).sort(function(a,b){return t[b]-t[a];}).map(function(k){return [k,t[k]];}); }
+    $('bySpec').innerHTML=tally('panel').slice(0,10).map(function(r){return '<div class="r"><span>'+esc(r[0])+'</span><b>'+n(r[1])+'</b></div>';}).join('');
+    $('byPath').innerHTML=tally('path').map(function(r){return '<div class="r"><span>'+esc(r[0])+'</span><b>'+n(r[1])+'</b></div>';}).join('');
+    $('byCo').innerHTML=tally('company').slice(0,15).map(function(r){return '<li>'+esc(r[0])+' <b>('+r[1]+')</b></li>';}).join('');
+  }
+})();
+</script>
+<script src="https://tools.obmd.com/disclaimer-gate.js" defer></script>
+</body>
+</html>
