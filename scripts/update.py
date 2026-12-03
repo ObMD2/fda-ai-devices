@@ -64,6 +64,26 @@ def bulk(name, cache, keep):
     return out, idx['export_date']
 
 
+# openFDA and the FDA AI list name the same review panels differently; use the AI list's names everywhere.
+PANEL_NAMES = {
+    'obstetrics/gynecology': 'Obstetrics and Gynecology',
+    'gastroenterology, urology': 'Gastroenterology-Urology',
+    'gastroenterology/urology': 'Gastroenterology-Urology',
+    'general, plastic surgery': 'General and Plastic Surgery',
+    'general & plastic surgery': 'General and Plastic Surgery',
+    'ear, nose, throat': 'Ear Nose & Throat',
+    'ear nose and throat': 'Ear Nose & Throat',
+    'toxicology': 'Clinical Toxicology',
+    'toxcicology': 'Clinical Toxicology',
+    'physical medicine': 'Physical Medicine',
+}
+
+
+def panel_name(p):
+    p = (p or '').strip()
+    return PANEL_NAMES.get(p.lower(), p)
+
+
 def mdy(s):
     return dt.datetime.strptime(s.strip(), '%m/%d/%Y').date().isoformat()
 
@@ -194,7 +214,8 @@ def main():
         d['fda'] = database_url(d['id'])
         d['pdf'] = summary_pdf_url(d['id'])
         if not d.get('panel') or d['panel'] == 'Unknown':
-            d['panel'] = code_panel.get(d['code'], '') or 'Unknown'
+            d['panel'] = code_panel.get(d['code'], '') or 'Not yet classified by FDA'
+        d['panel'] = panel_name(d['panel'])
 
     # 5. Curated content: women's health tags (approved by Dr. Grünebaum) and reviewed summaries
     def jload(fn, default):
