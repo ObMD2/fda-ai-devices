@@ -1,0 +1,378 @@
+{
+ "DEN210035": {
+  "reviewed": "2026-12-03",
+  "text": "A digital cytology system that scans ThinPrep Pap test slides; an AI algorithm picks the cells most likely to be abnormal and shows them in a gallery for the cytologist or pathologist to review. It supports cervical cancer screening across all Bethesda categories, and the glass slide should be examined under the microscope when the diagnosis is uncertain. In a study of 1,960 slides, sensitivity for HSIL+ was 81.5% with the system versus 74.0% with manual review, while specificity was slightly lower (94.8% versus 97.2%)."
+ },
+ "DEN240047": {
+  "reviewed": "2026-12-03",
+  "text": "The first FDA-authorized AI tool that predicts a woman's risk of being diagnosed with breast cancer in the next 5 years from a single screening mammogram; it does not detect or diagnose cancer. It reads the four standard 2D views from Hologic Selenia systems and gives a risk from 0 to 100%. In 77,511 exams from 44,112 women at five sites, AUC was 0.70 (0.66 when cancers present at the time of the mammogram were excluded). Calibration was not shown for women with implants, Asian women, women under 50 or over 65."
+ },
+ "K082483": {
+  "reviewed": "2026-12-03",
+  "text": "Software for Hologic digital mammography systems that estimates the volume of breast tissue and calculates volumetric breast density for each breast (dense fibroglandular tissue as a share of total breast volume). It gives radiologists added information on breast composition and is not a diagnostic aid. The FDA summary gives no performance numbers."
+ },
+ "K142037": {
+  "reviewed": "2026-12-03",
+  "text": "Update of Quantra that calculates breast density by volume and by area from digital mammography images and sorts it into categories that can help with BI-RADS breast composition reporting. Testing included Hologic, GE and Siemens systems, phantom accuracy, reproducibility and a comparison with 15 readers, but the FDA summary gives no results as numbers."
+ },
+ "K153427": {
+  "reviewed": "2026-12-03",
+  "text": "Software that measures volumetric breast density from the raw data of digital mammography and tomosynthesis and assigns a BI-RADS density category (4th or 5th edition), as added information for clinicians rather than a diagnostic aid. It builds a density map and reports fibroglandular volume, breast volume and dense tissue thickness. The FDA summary describes phantom, MRI and vendor comparisons but gives no performance numbers."
+ },
+ "K161959": {
+  "reviewed": "2026-12-03",
+  "text": "Software that helps physicians analyze breast ultrasound images: for a region the user selects, it automatically classifies the lesion's shape and orientation. It should not be the only basis for patient management. In testing on 1,204 cases for shape and 1,227 lesions for orientation, its accuracy fell within the range of three breast imaging physicians; the summary gives no sensitivity or specificity."
+ },
+ "K163623": {
+  "reviewed": "2026-12-03",
+  "text": "Update of Quantra that sorts breast density from mammography or tomosynthesis images into BI-RADS breast composition categories, with one result per woman. In a comparison with the consensus of 5 radiologists on 230 studies, it classified breasts as fatty versus dense correctly 92.9% (fatty) and 99.1% (dense) of the time on 2D mammograms and 92.0% and 94.0% on tomosynthesis."
+ },
+ "K173574": {
+  "reviewed": "2026-12-03",
+  "text": "Web-based software that estimates the BI-RADS 5th edition breast density category from 2D digital mammograms by comparing each image with databases of previously assessed images. It reports density per breast and per woman (using the denser breast), as added information for radiologists. It works with GE Senographe Essential and Hologic Selenia Dimensions images. The FDA summary states testing met its acceptance criteria but gives no numbers."
+ },
+ "K181704": {
+  "reviewed": "2026-12-03",
+  "text": "Software that helps physicians read screening mammograms by marking suspicious calcifications and soft tissue lesions and giving each region and each exam a score for the likelihood of cancer. It works with mammograms from several vendors. In a reader study of 14 radiologists and 240 cases, AUC rose from 0.866 without it to 0.886 with it, with no meaningful change in reading time (146 versus 149 seconds). Standalone sensitivity was 94.1% for calcifications and 72.0% for soft tissue lesions."
+ },
+ "K182310": {
+  "reviewed": "2026-12-03",
+  "text": "Update of Volpara breast density software for raw digital mammography and tomosynthesis data. It builds a density map and reports breast density, dense tissue thickness, focal density and a BI-RADS category, plus image quality measures, as added information for physicians interpreting mammograms rather than a diagnostic tool. The FDA summary gives no performance numbers."
+ },
+ "K182798": {
+  "reviewed": "2026-12-03",
+  "text": "Software for IVF laboratories that scores day 3 embryos from 1 to 5 for their likelihood of reaching the blastocyst stage, to help choose among several embryos that look equally suitable for transfer or freezing. It uses the timing of cell divisions recorded in EmbryoScope time-lapse incubators and works only with those incubators. In the study reported to FDA (81 patients), a higher score was associated with blastocyst development (odds ratio 4.13); the summary gives no sensitivity or specificity."
+ },
+ "K183285": {
+  "reviewed": "2026-12-03",
+  "text": "Triage software that reviews 2D screening mammograms and flags exams that appear to contain a suspicious finding so radiologists can read them sooner; it does not mark the images or replace the normal reading. In a retrospective study of 1,255 exams (400 with cancer), sensitivity was 86.9%, specificity 88.5% and AUC 0.951."
+ },
+ "K190442": {
+  "reviewed": "2026-12-03",
+  "text": "Machine learning decision support for breast ultrasound. For up to two regions the user selects on two views of one lesion, it gives one of four categories aligned with BI-RADS, with a confidence indicator, and also classifies shape and orientation. On 900 validation cases its standalone AUC was 0.882, and in a study of 15 readers, AUC improved by 0.037 with the software."
+ },
+ "K191994": {
+  "reviewed": "2026-12-03",
+  "text": "Version 2.1 of ProFound AI, computer-aided detection software that physicians use while reading 3D breast tomosynthesis exams. It marks soft tissue densities (masses, architectural distortions, asymmetries) and calcifications and gives each finding and each case a score from 0 to 100. This version extends it to Siemens tomosynthesis systems; it was tested on 694 and 322 cases, and the FDA summary states it met its targets without giving the numbers."
+ },
+ "K192287": {
+  "reviewed": "2026-12-03",
+  "text": "Update of Transpara, a reading aid for physicians interpreting screening mammograms. It marks suspicious calcifications and soft tissue lesions, shows a suspicion score for each region on request and gives each exam a score from 1 to 10. The FDA summary states that standalone detection improved over the earlier version but gives no numbers."
+ },
+ "K192854": {
+  "reviewed": "2026-12-03",
+  "text": "A reading aid for physicians interpreting 2D screening mammograms. It marks suspicious calcifications and soft tissue lesions and gives scores from 1 to 10 for each finding, each breast and each exam; patient management should not be based on its results alone. In a reader study of 14 radiologists and 240 cases, AUC rose from 0.77 to 0.80 with the software, while average reading time rose from 61 to 69 seconds. Standalone sensitivity was 84.7% and specificity 72.9%."
+ },
+ "K192973": {
+  "reviewed": "2026-12-03",
+  "text": "Software that assigns a BI-RADS 5th edition breast density category from mammography and tomosynthesis images, as added information for interpreting physicians and not a diagnostic aid. In 796 exams compared with expert radiologist consensus, agreement across the four density categories was high (kappa 0.87), and it classified breasts as fatty or dense correctly 88% and 96% of the time."
+ },
+ "K193229": {
+  "reviewed": "2026-12-03",
+  "text": "Update of Transpara that extends its deep learning reading aid from 2D mammograms to 3D breast tomosynthesis. It marks suspicious calcifications and soft tissue lesions, scores each region from 0 to 100 and each exam from 1 to 10, and works with mammograms from Hologic, Siemens, GE, Philips and Fujifilm and tomosynthesis from Hologic and Siemens. In a study of 18 radiologists reading 240 Siemens tomosynthesis exams, AUC rose from 0.833 to 0.863 with the software."
+ },
+ "K200905": {
+  "reviewed": "2026-12-03",
+  "text": "AI triage software that reviews 2D screening mammograms and flags exams with at least one suspicious finding so they move up the radiologist's worklist; it does not replace the normal reading. In a retrospective test of 835 mammograms (435 with cancer), AUC was 0.966; in its standard setting, sensitivity was 89.9% and specificity 90.8%."
+ },
+ "K201019": {
+  "reviewed": "2026-12-03",
+  "text": "Deep learning software used during the reading of Hologic 3D breast tomosynthesis exams. It marks and outlines suspicious lesions with a confidence score and gives a score for the whole case; the physician confirms or dismisses each mark. In a reader study of 17 physicians and 390 cases, sensitivity rose from 66.8% to 75.9% and AUC from 0.794 to 0.825 with the software, while recall of women without cancer rose from 23.4% to 25.8% and reading time by about 6 seconds."
+ },
+ "K201411": {
+  "reviewed": "2026-12-03",
+  "text": "Neural network software that assigns one of the four BI-RADS 5th edition breast density categories (A to D) from mammography or tomosynthesis images, combining image results into one category per study; it is added information, not a diagnostic aid. It was tested on 500 and 700 studies from two sites against radiologist consensus; the FDA summary calls its accuracy similar to the earlier device without giving numbers."
+ },
+ "K202013": {
+  "reviewed": "2026-12-03",
+  "text": "Deep learning software that assigns a BI-RADS 5th edition breast density category (A to D) from mammography or tomosynthesis images, with a probability for each category; it is not a diagnostic aid. In 871 exams compared with the consensus of five expert radiologists, agreement was high (kappa 0.90 across four categories, 0.88 for dense versus not dense)."
+ },
+ "K203517": {
+  "reviewed": "2026-12-03",
+  "text": "AI triage software that reviews 2D and 3D screening mammograms and flags suspicious exams so radiologists can read them sooner; it only changes worklist order and does not mark images. In multi-center testing, AUC was 0.966 for 2D mammograms (1,333 exams) and 0.985 for tomosynthesis (1,528 exams); for 2D, sensitivity was 91.2% at 88.9% specificity."
+ },
+ "K203822": {
+  "reviewed": "2026-12-03",
+  "text": "Version 3.0 of ProFound AI, computer-aided detection software that radiologists use while reading 3D breast tomosynthesis exams. It marks soft tissue densities and calcifications with finding and case scores; this version changed the software to improve specificity on GE and Hologic systems. The FDA summary reports a significant increase in specificity over version 2.0 but gives no numbers."
+ },
+ "K210404": {
+  "reviewed": "2026-12-03",
+  "text": "Version 1.7.0 of Transpara, a deep learning reading aid for 2D screening mammograms and 3D tomosynthesis that marks suspicious calcifications and soft tissue lesions with region and exam scores. This version improved detection and added Fujifilm tomosynthesis. On a test set of 1,240 exams with cancer and 7,882 without, AUC was 0.949 for 2D mammograms and 0.931 for tomosynthesis, both slightly higher than the earlier version."
+ },
+ "K210670": {
+  "reviewed": "2026-12-03",
+  "text": "Software that helps physicians analyze breast ultrasound images of suspicious soft tissue lesions referred for diagnostic ultrasound. It outlines the lesion on up to two views, gives a malignancy score with a BI-RADS category and classifies BI-RADS descriptors. In a reader study of 16 physicians and 628 cases, AUC rose from 0.779 to 0.816 with the software and reading time fell by about 40%; specificity stayed low (31.7% without, 36.1% with)."
+ },
+ "K211279": {
+  "reviewed": "2026-12-03",
+  "text": "Version 3.2 of Volpara breast density software, which estimates volumetric breast density and a BI-RADS category from raw mammography and tomosynthesis data, as added information for physicians. This version added image processing and quality assurance features and improved support for Hologic tomosynthesis. The FDA summary gives no performance numbers."
+ },
+ "K211431": {
+  "reviewed": "2026-12-03",
+  "text": "Software used with the Olea Sphere platform to view, analyze and report breast MRI: it outlines and measures lesions, supports BI-RADS reporting and calculates lesion depth to plan MRI-guided breast procedures. It is used by trained breast imaging physicians and MRI technologists. The FDA summary gives no performance numbers."
+ },
+ "K211541": {
+  "reviewed": "2026-12-03",
+  "text": "Version 2.0 of MammoScreen, a reading aid that marks findings on screening mammograms and scores their suspicion from 1 to 10; this version adds 3D tomosynthesis and improved 2D detection. In reader studies of 240 cases each, radiologist AUC rose from 0.77 to 0.80 on 2D mammograms (14 readers) and from 0.79 to 0.83 on tomosynthesis (20 readers) with the software."
+ },
+ "K211678": {
+  "reviewed": "2026-12-03",
+  "text": "AI software that helps find, locate and characterize areas suspicious for breast cancer on 2D screening mammograms, as an added tool viewed after the physician's own first reading. It marks lesions and gives lesion and breast scores. On 2,412 mammograms, standalone AUC was 0.903 (sensitivity 85.7%, specificity 75.6%), and in a study of 12 readers and 240 mammograms, AUC rose from 0.754 to 0.805 with the software."
+ },
+ "K212616": {
+  "reviewed": "2026-12-03",
+  "text": "AI decision support for diagnostic ultrasound of breast and thyroid lesions. For a region the user selects, the breast engine assigns a BI-RADS-aligned category and classifies shape and orientation; this version added thyroid analysis. In breast testing on 900 lesions, standalone AUC was 0.929, with sensitivity 97% and specificity 61%."
+ },
+ "K213642": {
+  "reviewed": "2026-12-03",
+  "text": "GE Voluson S6, S8, S8t, S10 and S10 Expert ultrasound systems, cleared for obstetric, gynecologic, transvaginal and other imaging. FDA lists this clearance as AI-enabled, but the decision summary does not describe which feature uses AI; it lists software tools such as SonoCNS, Sonobiometry Brain and IOTA ADNEX without explaining how they work. No clinical study was required."
+ },
+ "K213689": {
+  "reviewed": "2026-12-03",
+  "text": "GE Voluson P6 and P8 ultrasound systems, cleared for obstetric, gynecologic and other imaging. FDA lists this clearance as AI-enabled, but the decision summary does not describe which feature uses AI; it names software tools such as Sono FHR, Sonobiometry Brain and IOTA ADNEX only by name. No clinical study was required."
+ },
+ "K220080": {
+  "reviewed": "2026-12-03",
+  "text": "Cloud-based AI triage software that reviews 2D screening mammograms and flags exams with at least one suspicious finding so they move up the radiologist's worklist; it does not replace the normal reading. In a retrospective test of 800 cases (399 with cancer), AUC was 0.957, sensitivity 87% and specificity 89%."
+ },
+ "K220105": {
+  "reviewed": "2026-12-03",
+  "text": "Software that analyzes 3D breast tomosynthesis mammograms, together with their 2D images, to find soft tissue lesions and calcifications that may indicate cancer and assign suspicion levels to each finding and case. In a reader study of 18 radiologists and 240 cases, AUC rose from 0.865 to 0.925 with the software and sensitivity rose by 8.8 percentage points, with no significant change in specificity. Standalone AUC on 1,304 cases was 0.930."
+ },
+ "K220358": {
+  "reviewed": "2026-12-03",
+  "text": "GE Voluson Expert 18, 20 and 22 ultrasound systems, which added three AI features. SonoLyst sorts and grades fetal anatomy images from the second trimester; FetalHS suggests the 4-chamber and 3-vessel-trachea heart views in a clip and suggests a heart axis measurement; SonoPelvicFloor aligns the pelvic floor plane and measures it on 3D and 4D volumes. In GE's testing, SonoLyst sorted images correctly more than 80% of the time on over 40,000 images, and FetalHS was tested on over 400 clips from more than 250 patients at 18 to 25 weeks."
+ },
+ "K221347": {
+  "reviewed": "2026-12-03",
+  "text": "Version 1.7.2 of Transpara, a deep learning reading aid for 2D screening mammograms and 3D tomosynthesis that marks suspicious calcifications and soft tissue lesions with region and exam scores. This version improved tomosynthesis accuracy and added support for Giotto mammograms and GE tomosynthesis. On a test set of 10,690 exams (1,472 with cancer), AUC was 0.945 for both 2D and tomosynthesis, with 2D sensitivity of 95.0%."
+ },
+ "K221449": {
+  "reviewed": "2026-12-03",
+  "text": "Version 2.0 of Genius AI Detection, deep learning software used while reading 3D breast tomosynthesis. It marks masses, architectural distortions, asymmetries and calcifications with confidence scores and a case score. This version was trained on twice as many cancers and changed how calcifications are classified. On 764 exams, specificity rose 12% over the earlier version with sensitivity maintained; the summary does not give the sensitivity value."
+ },
+ "K222275": {
+  "reviewed": "2026-12-03",
+  "text": "Deep learning software that assigns one BI-RADS 5th edition breast density category (A to D) per mammography study, using 2D mammograms or synthetic 2D images from tomosynthesis. On 796 cases compared with the consensus of five expert radiologists, it chose the same one of four categories 81.3% of the time."
+ },
+ "K230096": {
+  "reviewed": "2026-12-03",
+  "text": "Version of Genius AI Detection 2.0 for 3D breast tomosynthesis that adds linking: when it finds a suspicious lesion on one view (CC or MLO), it shows the matching finding on the other view. The physician confirms or dismisses each mark. The linking feature was tested on 106 cancer cases and 561 negative screening cases; the FDA summary gives no accuracy numbers."
+ },
+ "K230346": {
+  "reviewed": "2026-12-03",
+  "text": "GE Voluson SWIFT and SWIFT+ ultrasound systems for obstetric, gynecologic and other imaging. The AI feature is Auto-Caliper, which places measurement calipers on ovarian follicles in 3D volumes. It was tested on 67 volumes (134 follicles) from Germany, India, Spain, the United Kingdom and the United States; the summary gives the 70% success target but not the result achieved."
+ },
+ "K230365": {
+  "reviewed": "2026-12-03",
+  "text": "Software that checks fetal ultrasound images while the scan is being done. It uses machine learning to recognize which standard view is on screen, find the expected anatomical structures in it and check that the view meets quality criteria, so it works as a reading aid during the exam. In the company's test of 17,885 images from 7 sites in the United States, France and Germany, it recognized views correctly 92.3% of the time; sensitivity for heart structures in the second and third trimester was 90.0% and for brain structures 85.7%."
+ },
+ "K231470": {
+  "reviewed": "2026-12-03",
+  "text": "AI software that helps physicians find and characterize suspected breast cancer on 3D tomosynthesis screening exams, showing lesion type, location, outline and score. It is the tomosynthesis version of Lunit INSIGHT MMG. On 2,202 exams, standalone AUC was 0.928, and in a reader study of 15 radiologists and 258 exams, AUC rose from 0.897 to 0.915 with the software."
+ },
+ "K231965": {
+  "reviewed": "2026-12-03",
+  "text": "Update of the GE Voluson Expert 18, 20 and 22 ultrasound systems with new AI features. Fibroid Mapping outlines the uterus, endometrium and fibroids automatically; SonoPelvicFloor 2.0 tracks the pelvic floor plane in 4D clips; SonoLyst sorts and grades second trimester images with a traffic-light quality signal. In GE's testing, Fibroid Mapping correctly outlined the uterus in 95%, endometrium in 89% and fibroids in 88% of 78 volumes, and SonoPelvicFloor 2.0 succeeded in 96% of good-quality volumes."
+ },
+ "K232096": {
+  "reviewed": "2026-12-03",
+  "text": "Deep learning software that measures volumetric breast density and breast volume and assigns a BI-RADS 5th edition density category from mammograms or synthetic 2D tomosynthesis images. In 800 women compared with eight breast imaging radiologists, it separated dense from non-dense breasts with 87.3% sensitivity and 90.4% specificity; it chose the same one of four categories 70.8% of the time."
+ },
+ "K233108": {
+  "reviewed": "2026-12-03",
+  "text": "AI triage software that reviews 2D screening mammograms and flags exams with at least one suspicious finding so they move up the radiologist's worklist. On 2,864 exams (1,000 from a U.S. dataset and 1,864 from Vietnam), sensitivity was 90.0%, specificity 91.0% and AUC 0.962."
+ },
+ "K233692": {
+  "reviewed": "2026-12-03",
+  "text": "GE Voluson Signature 18 and 20 ultrasound systems, cleared for obstetric, gynecologic, transvaginal and other imaging. FDA lists this clearance as AI-enabled, but the decision summary does not describe any feature as AI; it lists automated tools such as SonoAVC follicle caliper placement and Shadow Reduction without explaining how they work. No clinical study was required."
+ },
+ "K240301": {
+  "reviewed": "2026-12-03",
+  "text": "Version 3 of MammoScreen, a reading and reporting aid for screening mammograms and tomosynthesis. It marks suspicious lesions and calcifications with suspicion scores and now also reports lesion type, quadrant, depth and distance from the nipple, and can compare with one prior exam. On 7,544 exams from 3 U.S. centers, standalone AUC was 0.927 (sensitivity 91.2%, specificity 72.7%). In a reader study of 23 physicians and 240 mammograms, AUC rose from 0.797 to 0.871, sensitivity from 70.6% to 79.3% and specificity from 81.5% to 83.6% with the software."
+ },
+ "K240406": {
+  "reviewed": "2026-12-03",
+  "text": "An updated version of Sonio Detect, software that checks fetal ultrasound images during the scan. It recognizes standard views, finds anatomical structures in them, checks image quality and now also reports placenta location and fetal sex. In the company's test of 36,769 images, sensitivity was 93.7% for second and third trimester views and 91.4% for first trimester views; for fetal heart structures in the second and third trimester it was 91.9%, with specificity of 97.6%. No clinical study was reported."
+ },
+ "K240417": {
+  "reviewed": "2026-12-03",
+  "text": "Version 4.0 of iCAD's detection software, used while reading 3D breast tomosynthesis to mark soft tissue densities and calcifications. This version rebuilt and retrained the neural network, can use prior exams and limits marks to three per view; it includes an FDA-reviewed plan to add tomosynthesis systems. In standalone testing on 952 cases (251 with cancer), sensitivity was 90.0%, specificity 62.1% with prior exams and AUC 0.875."
+ },
+ "K241009": {
+  "reviewed": "2026-12-03",
+  "text": "Software that reads fetal heart rate and uterine contraction tracings at 32 weeks or later, before or during labor, and marks the baseline, accelerations, decelerations and contractions. It uses neural networks and gives secondary information only; FDA's label warns that decisions must not be based on its annotations alone and require review of the tracing itself. In a study of 70 tracings (30 preterm, 40 term) compared with expert readers, the company reports that it met all acceptance criteria; the summary does not give sensitivity or specificity values."
+ },
+ "K241561": {
+  "reviewed": "2026-12-03",
+  "text": "AI software that assigns a BI-RADS 5th edition breast density category (A to D) from screening mammograms or synthetic 2D tomosynthesis images, for women 40 or older without symptoms. It includes an FDA-reviewed plan for future updates. In 922 women compared with the consensus of 5 breast radiologists, agreement was high (kappa 0.89 across four categories, 0.85 for dense versus not dense)."
+ },
+ "K241747": {
+  "reviewed": "2026-12-03",
+  "text": "Update of Saige-Dx, an AI reading aid for 3D breast tomosynthesis screening exams that flags soft tissue lesions and calcifications that may indicate cancer, with finding and case suspicion levels. This version adds exams of one breast, exams with breast implants, and Hologic HD and GE images. On 1,804 women (236 with cancer), case-level AUC was 0.910."
+ },
+ "K241831": {
+  "reviewed": "2026-12-03",
+  "text": "Version 2.1.0 of Transpara, a deep learning reading aid for 2D screening mammograms and 3D tomosynthesis that marks suspicious calcifications and soft tissue lesions with region and exam scores. This version adds comparison with prior exams. On 10,207 exams (1,350 with biopsy-proven cancer), AUC was 0.960 for 2D and 0.955 for tomosynthesis; at 80% specificity, sensitivity was about 95% for both."
+ },
+ "K242130": {
+  "reviewed": "2026-12-03",
+  "text": "Version 3.6 of Koios DS, AI decision support for diagnostic ultrasound of breast lesions and thyroid nodules: for a region the user selects, it gives a cancer risk assessment and standard descriptors. This version updated the breast engine. In breast testing on 900 cases, standalone AUC was 0.945, sensitivity 97.6% and specificity 63.2%."
+ },
+ "K242168": {
+  "reviewed": "2026-12-03",
+  "text": "Update of the GE Voluson Expert 18, 20 and 22 ultrasound systems. It adds SonoLyst for the first trimester, which sorts and grades first trimester images with a traffic-light quality signal, and updates follicle measurement (SonoAVC Follicle 2.0) and pelvic floor analysis (SonoPelvicFloor 3.0, including anal sphincter analysis). In GE's testing, SonoAVC Follicle 2.0 measured follicles correctly 93.6% of the time on 2,708 follicles; first trimester SonoLyst was trained on images from 35,861 patients, but the summary gives only the 80% target, not the result."
+ },
+ "K242342": {
+  "reviewed": "2026-12-03",
+  "text": "Software that reviews second trimester fetal heart ultrasound clips (4-chamber, left and right outflow tract views) and flags eight findings that can suggest a congenital heart defect, such as an overriding artery, a septal defect at the cardiac crux or a size difference between the ventricles. It is a reading aid for ObGyn and maternal-fetal medicine physicians, for singleton pregnancies in women 18 or older; it is not for multiple pregnancies, heterotaxy or newborns. In the company's test of 877 exams from 11 centers, sensitivity for any suspicious finding was 97.7% and specificity 97.7%. In a reader study of 14 physicians and 200 exams, AUC rose from 0.825 without the software to 0.974 with it."
+ },
+ "K242652": {
+  "reviewed": "2026-12-03",
+  "text": "Version 1.1 of Lunit INSIGHT DBT, AI software that helps physicians find and characterize suspected breast cancer on 3D tomosynthesis screening exams, showing lesion type, location, outline and score. This version updated the AI engine with more training data. Standalone AUC was 0.931; the FDA summary does not state the number of exams tested."
+ },
+ "K243341": {
+  "reviewed": "2026-12-03",
+  "text": "Update of Genius AI Detection 2.0, software that marks masses, architectural distortions, asymmetries and calcifications on 3D breast tomosynthesis with confidence and case scores while the physician reads. This version adds the Hologic Envision platform, exams with breast implants and linking of findings between the two views. On 1,475 women, accuracy did not differ from the earlier version; in 480 women with implants, sensitivity was 76% and specificity 67%."
+ },
+ "K243614": {
+  "reviewed": "2026-12-03",
+  "text": "Software that helps physicians find abnormal findings on fetal ultrasound images from 11 to 41 weeks, during or after the exam. It flags and describes abnormal findings on the views it recognizes; FDA's label states that patient management should not be based on its results alone. In the company's test of 8,745 images from 1,115 exams, sensitivity was 93.2% and specificity 90.8%. In a reader study of 13 physicians (maternal-fetal medicine, ObGyn and radiology) reading 750 images, accuracy measured as AUC rose from 0.689 without the software to 0.909 with it."
+ },
+ "K243679": {
+  "reviewed": "2026-12-03",
+  "text": "Version 4 of MammoScreen, a reading and reporting aid that marks suspicious lesions and calcifications on mammograms and tomosynthesis, scores them from 1 to 10 and can use prior exams. This version adds the Hologic Envision system and an FDA-reviewed plan for future updates. In standalone testing on 1,475 women (2,950 studies), AUC was 0.894 per mammogram; three reader studies showed higher reader AUC with the software, without numbers in the summary."
+ },
+ "K243685": {
+  "reviewed": "2026-12-03",
+  "text": "Update of MammoScreen BD, machine learning software that assigns a BI-RADS 5th edition breast density category from screening mammograms or synthetic 2D tomosynthesis images, for women 40 or older without symptoms; it is added information, not a diagnosis. This version adds Hologic Envision and GE mammograms. Agreement with the consensus of five breast radiologists was high in three test sets (922, 500 and 376 women; kappa 0.89 to 0.93)."
+ },
+ "K243688": {
+  "reviewed": "2026-12-03",
+  "text": "Version 3.1.0 of Saige-Dx, an AI reading aid for 3D breast tomosynthesis screening exams that marks soft tissue lesions and calcifications that may indicate cancer with suspicion levels. This version changed deployment (including cloud use), speed and memory use. The FDA summary refers to earlier reader and standalone studies but gives no numbers."
+ },
+ "K243705": {
+  "reviewed": "2026-12-03",
+  "text": "Version 2.5.0 of Saige-Density, which assigns one BI-RADS 5th edition breast density category (A to D) per mammography study. This version changed how the software is installed and run (including cloud use) and its speed; the algorithm's purpose is unchanged. The FDA summary gives no performance numbers."
+ },
+ "K243851": {
+  "reviewed": "2026-12-03",
+  "text": "Cloud software that analyzes time-lapse videos of embryos from fertilization to day 3 and gives a score predicting whether each embryo will reach the blastocyst stage on day 5, to help choose a day 3 embryo when several look suitable. It uses a neural network on images from the EmbryoScope version D incubator only. In company testing on 1,726 embryos, AUC was 0.88. In a clinical study of 703 embryos from 59 patients, embryologists using the score had higher specificity (0.444 versus 0.246) but lower sensitivity (0.846 versus 0.893) than with morphology alone."
+ },
+ "K250543": {
+  "reviewed": "2026-12-03",
+  "text": "GE Voluson Performance 16 and 18 ultrasound systems for obstetric, gynecologic and other imaging. They carry four AI features moved over unchanged from the Voluson Expert systems: SonoPelvicFloor 3.0, SonoAVC Follicle 2.0 (follicle measurement), Fibroid Mapping and SonoLyst Live (image quality signal). The summary reports no new performance data; GE states the algorithms were not changed."
+ },
+ "K250781": {
+  "reviewed": "2026-12-03",
+  "text": "Software that scores images of day 5, 6 and 7 blastocysts, using the image plus the patient's age, day of culture and donor-egg status, to help choose among blastocysts that embryologists already judged suitable for transfer or freezing. It uses neural networks. In the LOTUS randomized trial (283 patients analyzed), the clinical pregnancy rate was 72.9% when the software guided selection and 68.0% with standard morphology, a difference that showed non-inferiority but not superiority."
+ },
+ "K251071": {
+  "reviewed": "2026-12-03",
+  "text": "Version 1.1 of Fetal EchoScan, software that reviews second trimester fetal heart ultrasound clips (4-chamber, left and right outflow tract views) and flags suspicious findings that can suggest a congenital heart defect, as an adjunct to the fetal heart exam in women 18 or older. The testing reported is the same as for the first version: in 877 exams from 11 centers, sensitivity for any suspicious finding was 97.7% and specificity 97.7%, and in a reader study of 14 physicians, AUC rose from 0.825 without the software to 0.974 with it."
+ },
+ "K251873": {
+  "reviewed": "2026-12-03",
+  "text": "Update of Saige-Dx, an AI reading aid for 3D breast tomosynthesis screening exams that marks soft tissue lesions and calcifications that may indicate cancer with suspicion levels. This version updated the AI algorithm and added an output option. It was tested on 2,002 screening exams (259 with cancer) from 12 sites; the FDA summary gives no sensitivity, specificity or AUC values."
+ },
+ "K252148": {
+  "reviewed": "2026-12-03",
+  "text": "A tool for Butterfly handheld ultrasound probes (iQ+ and iQ3) that estimates gestational age between 16 and 37 weeks in a singleton pregnancy. The user makes short sweeps across the abdomen guided by on-screen animations, and a deep learning model estimates gestational age without standard biometry. FDA's label states the result is not intended for prenatal management or delivery planning. In a study of 111 women at four U.S. sites, the average difference from standard biometry ranged from under 1 day to about 5 days depending on probe and gestational age, with wider spread late in pregnancy."
+ },
+ "K252294": {
+  "reviewed": "2026-12-03",
+  "text": "Version 1.2 of Fetal EchoScan, software that reviews second trimester fetal heart ultrasound clips and flags eight findings that can suggest a congenital heart defect. It is a reading aid for interpreting physicians and is not for multiple pregnancies, fetal heterotaxy or newborns. In the company's test of 877 exams from 11 centers, sensitivity for any suspicious finding was 98.4% and specificity 97.0%. The reader study cited (14 physicians, 200 exams) showed AUC rising from 0.825 without the software to 0.974 with it."
+ },
+ "K252328": {
+  "reviewed": "2026-12-03",
+  "text": "Update of the GE Voluson Expert 18, 20 and 22 ultrasound systems for first trimester scanning. SonoLyst sorts first trimester images, grades them and checks that the exam protocol is complete, SonoLyst Live gives a traffic-light quality signal, and SonoBiometry checks crown-rump length caliper placement. In GE's testing on one probe group (396 patients, about half from the United States and half from Europe), image sorting was correct 93% of the time and grading 84%."
+ },
+ "K252433": {
+  "reviewed": "2026-12-03",
+  "text": "Version 3 of Sonio Detect, software that checks fetal ultrasound images during the scan. It recognizes 14 first trimester and 40 second and third trimester views, finds anatomical structures in them, checks image quality and marks structures with boxes on the image. In the company's test of 22,496 images, sensitivity for second and third trimester views was 90.1% (specificity 99.3%) and for heart structures 91.4% (specificity 96.3%). It was validated only with GE, Canon, Philips and Samsung ultrasound machines."
+ },
+ "K252482": {
+  "reviewed": "2026-12-03",
+  "text": "AI triage software that reviews 3D breast tomosynthesis screening exams and flags exams with at least one suspicious finding so they move up the radiologist's worklist; it extends the earlier 2D version (CogNet QmTRIAGE) to tomosynthesis. In 806 women (403 with cancer), sensitivity was 88.1%, specificity 91.6% and AUC 0.955."
+ },
+ "K252954": {
+  "reviewed": "2026-12-03",
+  "text": "AI triage software that reviews 2D and 3D screening mammograms and tags suspicious exams so they move up the radiologist's worklist; it does not mark images. In 1,019 cases (468 2D and 551 tomosynthesis), sensitivity was 89.8%, specificity 95.0% and AUC 0.963."
+ },
+ "K253796": {
+  "reviewed": "2026-12-03",
+  "text": "Version 1.2 of Lunit INSIGHT DBT, AI software that marks soft tissue lesions and calcifications on 3D tomosynthesis screening exams with a likelihood of cancer. This version adds Siemens and Fujifilm images, a case abnormality level, extra sensitivity settings, comparison with prior exams and optional breast density display. On 3,277 exams, standalone AUC was 0.939, with sensitivity 91.1% and specificity 77.6% at the default setting."
+ },
+ "K253825": {
+  "reviewed": "2026-12-03",
+  "text": "Update of Saige-Dx, an AI reading aid for 3D breast tomosynthesis screening exams that marks soft tissue lesions and calcifications that may indicate cancer with suspicion levels. This version uses prior exams to reduce false positive marks, shows matching findings on prior exams and adds Siemens systems. It was tested on 2,425 Siemens exams and 684 women with prior exams; the FDA summary gives no sensitivity, specificity or AUC values."
+ },
+ "K253884": {
+  "reviewed": "2026-12-03",
+  "text": "Version 3.8 of Koios DS, AI decision support for diagnostic ultrasound of breast lesions and thyroid nodules. This version updated the thyroid engine; breast performance is unchanged. For the breast, on 900 lesions, AUC was 0.945, sensitivity 97.6% and specificity 63.2%."
+ },
+ "K254115": {
+  "reviewed": "2026-12-03",
+  "text": "Software that analyzes digitized pathology slides (H&E stained) of a removed breast cancer, together with the patient's age, tumor size and lymph node status, to estimate the risk of distant metastasis at 5 and 10 years. It is for adults with early stage, hormone receptor positive, HER2 negative breast cancer with no or limited lymph node spread (N0 or N1) who may receive standard additional treatment. It does not use breast imaging. The FDA summary gives no performance numbers."
+ },
+ "K260086": {
+  "reviewed": "2026-12-03",
+  "text": "Software that helps physicians analyze breast ultrasound images of lesions suspicious for cancer. It highlights the lesion, measures it and gives a score from 0 to 100 with a suggested BI-RADS category and descriptors. In a reader study of 16 physicians and 797 cases, AUC rose from 0.766 to 0.873 with the software, sensitivity from 91.3% to 94.2% and specificity from 36.1% to 55.3%. Standalone on 1,285 cases, AUC was 0.907."
+ },
+ "K260303": {
+  "reviewed": "2026-12-03",
+  "text": "Web-based machine learning software that helps physicians analyze breast ultrasound images of soft tissue lesions referred for diagnostic ultrasound. It locates the suspicious lesion on two views and gives a BI-RADS category and standard descriptors for the physician to review. In a reader study of 16 physicians and 589 cases, AUC rose from 0.824 to 0.897 with the software; sensitivity rose 8.0 points and specificity fell 4.4 points. Standalone on 972 patients, sensitivity was 94.7% and specificity 51.4%."
+ },
+ "K260320": {
+  "reviewed": "2026-12-03",
+  "text": "Version 1.1.10 of Lunit INSIGHT MMG, AI software that helps physicians find, locate and characterize suspicious areas on 2D screening mammograms, showing a heatmap or abnormality score for each breast. This version updated the AI model. On 2,412 mammograms, standalone AUC was 0.910, sensitivity 82.4% and specificity 81.5%."
+ },
+ "K260714": {
+  "reviewed": "2026-12-03",
+  "text": "Version 5 of MammoScreen, a reading and reporting aid that marks suspicious lesions and calcifications on 2D mammograms and 3D tomosynthesis, scores them from 1 to 10 and can use prior exams. This version fixes errors and handles extra and duplicated views; the algorithm itself is unchanged. In standalone testing on 9,789 women, AUC per mammogram was 0.911 to 0.920."
+ },
+ "K260898": {
+  "reviewed": "2026-12-03",
+  "text": "Update of Transpara 2.1.0, a deep learning reading aid for 2D screening mammograms and 3D tomosynthesis that marks suspicious calcifications and soft tissue lesions with region and exam scores. This clearance adds comparison with prior exams for tomosynthesis on GE systems. On 10,207 exams (1,350 with cancer), AUC was 0.960 for 2D and 0.955 for tomosynthesis."
+ },
+ "K261519": {
+  "reviewed": "2026-12-03",
+  "text": "A version of Sonio Suspect that runs inside other imaging software rather than as a separate web application. Like the earlier version, it flags and describes abnormal findings on fetal ultrasound images from 11 to 41 weeks, and FDA's label states that patient management should not be based on its results alone. In the company's bench test, sensitivity was 92.5% and specificity 90.4%; the number of images tested is not stated in the summary."
+ },
+ "K261736": {
+  "reviewed": "2026-12-03",
+  "text": "Software for assessing embryo images in assisted reproduction (FDA product code PBH, Embryo Image Assessment System), cleared September 18, 2026. The FDA has not yet posted a decision summary for this clearance, so its intended use and testing cannot yet be described here."
+ },
+ "K263749": {
+  "reviewed": "2026-12-03",
+  "text": "A newer clearance of CadAI-B Dx, breast ultrasound software for lesions suspicious for cancer (FDA product code QDQ), cleared November 6, 2026. The FDA has not yet posted a decision summary for this clearance, so what changed and how it was tested cannot yet be described here."
+ },
+ "P040028": {
+  "reviewed": "2026-12-03",
+  "text": "A non-contact optical system used during colposcopy for women referred after an abnormal Pap test (ASC, LSIL or HSIL+), to help find high-grade cervical disease (CIN 2,3+). It scans the cervix with fluorescence and reflectance spectroscopy and an algorithm classifies the tissue. In the main study (193 women evaluable; stopped early), it found 9 additional CIN 2,3+ cases missed at colposcopy, but added about 4 false positives for each extra true case (FDA's analysis)."
+ },
+ "P130020/S005": {
+  "reviewed": "2026-12-03",
+  "text": "GE Senographe Pristina 3D mammography system with tomosynthesis. This 2025 supplement approved a new tomosynthesis reconstruction that uses deep learning to correct sparse-view artifacts, compensate for patient motion and make soft tissue lesions more visible in the synthetic 2D image. FDA has posted no summary document with performance data for this supplement."
+ },
+ "P140011/S008": {
+  "reviewed": "2026-12-03",
+  "text": "Siemens MAMMOMAT B.brilliant mammography system with tomosynthesis. This 2024 supplement approved a new tomosynthesis image reconstruction method (PREMIA), faster scanning hardware and the new name. FDA has posted no summary document for this supplement, so the AI component and its testing cannot be described here."
+ },
+ "P200003": {
+  "reviewed": "2026-12-03",
+  "text": "A breast imaging system that adds optoacoustic imaging (near-infrared light that estimates blood oxygen in a mass) to standard ultrasound, for adults referred for diagnostic work-up of a breast abnormality; it does not replace screening mammography or biopsy. An AI tool, SenoGram, estimates the probability of cancer from feature scores the user enters. In a study of 15 readers and 480 masses, at 98% sensitivity, specificity was 47.2% with optoacoustic imaging added versus 38.2% with ultrasound alone."
+ },
+ "P250008": {
+  "reviewed": "2026-12-03",
+  "text": "An imaging system used in the operating room to examine lumpectomy specimens from women with biopsy-confirmed breast cancer. It takes 3D optical coherence tomography images of the removed tissue, and an AI tool (ImgAssist) highlights suspicious areas at the margins for the surgeon's review, alongside standard methods. In 206 patients, women left with at least one positive margin fell from 17% with standard care to 13.6% with the device; with the device, margin-level sensitivity rose from 48.7% to 61.5% and specificity fell from 72.1% to 65.8%."
+ },
+ "P940029": {
+  "reviewed": "2026-12-03",
+  "text": "An early automated Pap smear review system, approved by FDA in November 1995 under the generic name automated cervical cytology slide reader. The FDA database for this approval has no posted summary document, so how it works and how it was tested cannot be described from FDA records here."
+ },
+ "P950009": {
+  "reviewed": "2026-12-03",
+  "text": "One of the first automated Pap smear readers, approved by FDA in September 1995 under the generic name automated cervical cytology slide reader; its trade name describes it as an automatic Pap screener and quality-control system. The FDA database for this approval has no posted summary document, so how it works and how it was tested cannot be described from FDA records here. Later changes were approved as supplements."
+ }
+}

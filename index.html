@@ -427,7 +427,7 @@ footer .fine{border-top:1px solid rgba(255,255,255,.12);padding-top:16px;padding
     if (d.status==='candidate'){
       h+='<p class="note warn"><b>New, pending FDA listing.</b> FDA cleared this device on '+fd(d.date)+', after the FDA last updated its AI list. It is flagged because '+d.why.map(esc).join(', and ')+'. The FDA has not yet confirmed that it uses AI.</p>';
     }
-    if (d.summary){ h+='<h3>What it does</h3><p>'+esc(d.summary.text)+'</p><p class="note">Written from the FDA decision summary'+(d.summary.reviewed?', reviewed '+fd(d.summary.reviewed):'')+'.</p>'; }
+    if (d.summary){ h+='<h3>What it does</h3><p>'+esc(d.summary.text)+'</p><p class="note">Written only from FDA records for this device; numbers are those the company reported to FDA.'+(d.summary.reviewed?' Reviewed by Amos Grünebaum, MD, on '+fd(d.summary.reviewed)+'.':'')+'</p>'; }
     h+='<dl class="kv">'+
       '<dt>FDA decision</dt><dd>'+fd(d.date)+'</dd>'+
       '<dt>Submission number</dt><dd>'+esc(d.id)+'</dd>'+
