@@ -1,10 +1,10 @@
 {
  "BXQ": {},
  "BZD": {
-  "Malfunction": 246857,
-  "Injury": 53758,
-  "Death": 4571,
-  "Other": 163,
+  "Malfunction": 247236,
+  "Injury": 53759,
+  "Death": 4572,
+  "Other": 173,
   "": 51
  },
  "BZG": {
@@ -21,29 +21,29 @@
   "Other": 3
  },
  "CCK": {
-  "Malfunction": 12839,
-  "Injury": 129,
+  "Malfunction": 12961,
+  "Injury": 130,
   "Death": 34,
-  "Other": 18,
+  "Other": 24,
   "": 8
  },
  "DPS": {
-  "Malfunction": 765,
-  "Injury": 74,
-  "Death": 35,
-  "Other": 18,
+  "Malfunction": 769,
+  "Injury": 75,
+  "Death": 36,
+  "Other": 19,
   "": 16
  },
  "DPT": {
-  "Malfunction": 389,
+  "Malfunction": 396,
   "Injury": 16,
   "Death": 7
  },
  "DQA": {
-  "Malfunction": 13044,
-  "Injury": 591,
-  "Death": 365,
-  "Other": 168,
+  "Malfunction": 13094,
+  "Injury": 593,
+  "Death": 366,
+  "Other": 175,
   "": 66
  },
  "DQD": {
@@ -51,14 +51,14 @@
   "Other": 1
  },
  "DQK": {
-  "Malfunction": 3893,
-  "Injury": 620,
+  "Malfunction": 3938,
+  "Injury": 624,
   "Death": 53,
-  "Other": 18,
+  "Other": 24,
   "": 9
  },
  "DRG": {
-  "Malfunction": 1589,
+  "Malfunction": 1598,
   "Death": 73,
   "Injury": 52,
   "": 11,
@@ -68,34 +68,34 @@
   "Malfunction": 8
  },
  "DSH": {
-  "Injury": 871,
+  "Injury": 873,
   "Malfunction": 97,
   "Death": 6,
-  "Other": 3
+  "Other": 5
  },
  "DSI": {
-  "Malfunction": 30261,
-  "Injury": 2619,
-  "Death": 508,
-  "Other": 53,
+  "Malfunction": 30284,
+  "Injury": 2622,
+  "Death": 507,
+  "Other": 54,
   "": 14
  },
  "DXH": {
   "Malfunction": 46,
   "Injury": 21,
-  "Death": 4,
+  "Death": 3,
   "": 1
  },
  "GKZ": {
-  "Malfunction": 22450,
+  "Malfunction": 22457,
   "Other": 629,
-  "Injury": 320,
+  "Injury": 321,
   "": 37,
   "Death": 17
  },
  "GWF": {
-  "Malfunction": 3243,
-  "Injury": 113,
+  "Malfunction": 3275,
+  "Injury": 114,
   "Other": 13,
   "": 3,
   "Death": 1
@@ -106,8 +106,8 @@
   "": 1
  },
  "GXY": {
-  "Malfunction": 231,
-  "Injury": 225,
+  "Injury": 234,
+  "Malfunction": 232,
   "Other": 73,
   "": 11,
   "Death": 1
@@ -116,51 +116,51 @@
   "Malfunction": 3
  },
  "HAW": {
-  "Malfunction": 39737,
-  "Injury": 2981,
-  "Other": 135,
+  "Malfunction": 39840,
+  "Injury": 2989,
+  "Other": 138,
   "": 128,
-  "Death": 105
+  "Death": 106
  },
  "HGM": {
-  "Malfunction": 870,
-  "Death": 195,
+  "Malfunction": 887,
+  "Death": 196,
   "Injury": 144,
-  "Other": 24,
+  "Other": 32,
   "": 12
  },
  "IYE": {
-  "Malfunction": 2292,
-  "Injury": 324,
-  "Other": 301,
+  "Malfunction": 2291,
+  "Injury": 327,
+  "Other": 306,
   "": 143,
   "Death": 21,
   "No answer provided": 1
  },
  "IYN": {
-  "Malfunction": 2466,
-  "Injury": 272,
-  "Death": 35,
+  "Malfunction": 2637,
+  "Injury": 274,
+  "Death": 36,
   "Other": 27,
   "": 10
  },
  "IYO": {
-  "Malfunction": 6368,
-  "Injury": 242,
+  "Malfunction": 6402,
+  "Injury": 241,
   "Other": 42,
   "Death": 17,
   "": 9
  },
  "IZL": {
   "Malfunction": 708,
-  "Injury": 159,
+  "Injury": 162,
   "Other": 27,
   "No answer provided": 15,
   "": 14,
   "Death": 8
  },
  "JAA": {
-  "Malfunction": 90165,
+  "Malfunction": 90166,
   "Injury": 220,
   "Other": 86,
   "": 72,
@@ -168,26 +168,26 @@
   "Death": 20
  },
  "JAK": {
-  "Malfunction": 2875,
-  "Injury": 1530,
+  "Malfunction": 2884,
+  "Injury": 1537,
   "": 480,
   "Death": 220,
   "Other": 113,
   "No answer provided": 83
  },
  "JFY": {
-  "Malfunction": 575,
+  "Malfunction": 583,
   "Injury": 14,
   "Other": 1
  },
  "JIL": {
-  "Malfunction": 528,
+  "Malfunction": 530,
   "": 41,
   "Other": 27,
   "Injury": 15
  },
  "JIR": {
-  "Malfunction": 25,
+  "Malfunction": 27,
   "Other": 11,
   "": 6,
   "Injury": 2
@@ -210,8 +210,8 @@
   "": 2
  },
  "KPR": {
-  "Malfunction": 963,
-  "Injury": 152,
+  "Malfunction": 965,
+  "Injury": 153,
   "Other": 71,
   "No answer provided": 37,
   "": 8,
@@ -219,15 +219,15 @@
  },
  "KPS": {
   "Malfunction": 643,
-  "Injury": 165,
-  "Other": 120,
+  "Injury": 166,
+  "Other": 121,
   "": 118,
   "Death": 8
  },
  "KWS": {
-  "Injury": 20093,
-  "Malfunction": 2574,
-  "Other": 1214,
+  "Injury": 20275,
+  "Malfunction": 2588,
+  "Other": 1216,
   "": 69,
   "Death": 33
  },
@@ -246,30 +246,30 @@
   "": 1
  },
  "LLZ": {
-  "Malfunction": 19753,
-  "Injury": 124,
-  "Other": 82,
+  "Malfunction": 19793,
+  "Injury": 125,
+  "Other": 84,
   "Death": 41,
   "": 31
  },
  "LNH": {
-  "Injury": 2214,
-  "Malfunction": 2104,
-  "Other": 389,
+  "Injury": 2234,
+  "Malfunction": 2135,
+  "Other": 392,
   "": 89,
   "Death": 37
  },
  "LWS": {
-  "Injury": 229235,
-  "Malfunction": 144281,
-  "Death": 10122,
-  "Other": 708,
-  "": 671,
+  "Injury": 230357,
+  "Malfunction": 145379,
+  "Death": 10141,
+  "Other": 730,
+  "": 672,
   "No answer provided": 1
  },
  "MAX": {
-  "Malfunction": 5947,
-  "Injury": 3308,
+  "Malfunction": 5995,
+  "Injury": 3329,
   "Other": 46,
   "Death": 31,
   "": 30
@@ -282,19 +282,19 @@
   "Death": 5
  },
  "MHX": {
-  "Malfunction": 27512,
-  "Injury": 3797,
-  "Death": 1932,
-  "Other": 155,
+  "Malfunction": 27851,
+  "Injury": 3864,
+  "Death": 1943,
+  "Other": 166,
   "": 125,
   "No answer provided": 1
  },
  "MKJ": {
-  "Malfunction": 263082,
-  "Death": 4544,
-  "Injury": 1982,
+  "Malfunction": 264077,
+  "Death": 4554,
+  "Injury": 2007,
   "": 1519,
-  "Other": 578
+  "Other": 584
  },
  "MLO": {
   "Malfunction": 18,
@@ -310,13 +310,13 @@
  },
  "MNR": {
   "Malfunction": 89,
-  "Injury": 32,
+  "Injury": 33,
   "Other": 4,
   "": 2,
   "Death": 1
  },
  "MQB": {
-  "Malfunction": 1043,
+  "Malfunction": 1047,
   "Injury": 109,
   "No answer provided": 77,
   "Other": 32,
@@ -324,37 +324,37 @@
   "Death": 11
  },
  "MRZ": {
-  "Malfunction": 504,
+  "Malfunction": 506,
   "Injury": 25,
   "": 13,
-  "Other": 2
+  "Other": 3
  },
  "MUD": {
-  "Malfunction": 673,
+  "Malfunction": 678,
   "Injury": 55,
   "Other": 10,
-  "Death": 6,
+  "Death": 8,
   "": 1,
   "No answer provided": 1
  },
  "MUJ": {
   "Malfunction": 628,
-  "Injury": 96,
+  "Injury": 98,
   "Other": 62,
   "": 13,
   "Death": 11
  },
  "MVK": {
-  "Malfunction": 110990,
-  "Injury": 37070,
-  "Death": 3803,
+  "Malfunction": 111703,
+  "Injury": 37323,
+  "Death": 3831,
   "": 9,
   "Other": 4
  },
  "MWI": {
-  "Malfunction": 2034,
-  "Injury": 120,
-  "Death": 46,
+  "Malfunction": 2110,
+  "Injury": 122,
+  "Death": 49,
   "Other": 16,
   "": 8
  },
@@ -367,34 +367,34 @@
  },
  "MWM": {},
  "MXD": {
-  "Malfunction": 11085,
-  "Injury": 2288,
+  "Malfunction": 11279,
+  "Injury": 2322,
   "Death": 4,
   "Other": 1
  },
  "MYE": {},
  "MYN": {
-  "Malfunction": 3,
+  "Malfunction": 4,
   "Injury": 1
  },
  "NAY": {
-  "Malfunction": 133394,
-  "Injury": 11462,
-  "Other": 1142,
-  "Death": 806,
+  "Malfunction": 136220,
+  "Injury": 11602,
+  "Other": 1180,
+  "Death": 813,
   "": 90
  },
  "NBW": {
-  "Malfunction": 391398,
-  "Injury": 37969,
-  "Other": 2543,
+  "Malfunction": 391844,
+  "Injury": 37987,
+  "Other": 2544,
   "": 899,
   "Death": 116
  },
  "NCG": {},
  "NDC": {
-  "Malfunction": 1981,
-  "Injury": 198,
+  "Malfunction": 2082,
+  "Injury": 214,
   "Other": 8,
   "": 2,
   "Death": 2
@@ -405,7 +405,7 @@
  },
  "NMN": {},
  "NQQ": {
-  "Malfunction": 38,
+  "Malfunction": 39,
   "Injury": 31
  },
  "NVI": {
@@ -415,10 +415,10 @@
   "Malfunction": 1
  },
  "OBJ": {
-  "Malfunction": 6939,
-  "Injury": 1108,
+  "Malfunction": 7031,
+  "Injury": 1122,
   "Death": 84,
-  "Other": 20,
+  "Other": 25,
   "": 4,
   "No answer provided": 1
  },
@@ -428,9 +428,9 @@
  },
  "OIW": {},
  "OLO": {
-  "Malfunction": 17210,
-  "Injury": 3812,
-  "Other": 16,
+  "Malfunction": 17421,
+  "Injury": 3844,
+  "Other": 18,
   "": 13,
   "Death": 13
  },
@@ -453,12 +453,12 @@
   "Injury": 1
  },
  "OOG": {
-  "Injury": 196,
-  "Malfunction": 66
+  "Injury": 201,
+  "Malfunction": 67
  },
  "OTE": {
-  "Malfunction": 994,
-  "Injury": 55,
+  "Malfunction": 1050,
+  "Injury": 57,
   "Death": 12,
   "": 1
  },
@@ -468,18 +468,18 @@
   "Malfunction": 2
  },
  "OWB": {
-  "Malfunction": 50197,
-  "Injury": 612,
-  "Death": 110,
+  "Malfunction": 50534,
+  "Injury": 620,
+  "Death": 112,
   "No answer provided": 45,
   "": 16,
-  "Other": 7
+  "Other": 8
  },
  "OXO": {
-  "Malfunction": 10692,
+  "Malfunction": 10693,
   "Injury": 292,
   "Death": 8,
-  "Other": 6,
+  "Other": 7,
   "": 4,
   "No answer provided": 3
  },
@@ -502,13 +502,13 @@
   "": 1
  },
  "PGW": {
-  "Malfunction": 1708,
+  "Malfunction": 1724,
   "Injury": 61,
   "Death": 1
  },
  "PHX": {
-  "Injury": 11919,
-  "Malfunction": 1521,
+  "Injury": 12145,
+  "Malfunction": 1552,
   "Death": 12,
   "Other": 2
  },
@@ -553,13 +553,13 @@
  },
  "PZM": {},
  "PZP": {
-  "Injury": 781,
-  "Malfunction": 686,
-  "Death": 37,
-  "Other": 3
+  "Injury": 793,
+  "Malfunction": 689,
+  "Death": 38,
+  "Other": 4
  },
  "QAQ": {
-  "Malfunction": 30,
+  "Malfunction": 31,
   "Injury": 1
  },
  "QAS": {},
@@ -649,7 +649,7 @@
   "Malfunction": 1
  },
  "SAK": {
-  "Malfunction": 35
+  "Malfunction": 37
  },
  "SAO": {},
  "SAR": {},
@@ -659,7 +659,7 @@
  "SAX": {},
  "SBC": {},
  "SBF": {
-  "Injury": 4
+  "Injury": 6
  },
  "SBQ": {},
  "SDJ": {},
@@ -680,5 +680,36 @@
  "SIF": {},
  "SIG": {
   "Injury": 1
- }
+ },
+ "EOQ": {
+  "Malfunction": 30096,
+  "Injury": 4362,
+  "Death": 220,
+  "Other": 102,
+  "": 14
+ },
+ "LHN": {
+  "Malfunction": 79,
+  "Injury": 28,
+  "": 26,
+  "Death": 2,
+  "Other": 2,
+  "No answer provided": 1
+ },
+ "OLX": {
+  "Injury": 1,
+  "Malfunction": 1
+ },
+ "PHP": {
+  "Malfunction": 20,
+  "Injury": 10,
+  "Other": 3,
+  "Death": 1
+ },
+ "PYT": {
+  "Malfunction": 2,
+  "Injury": 1,
+  "Other": 1
+ },
+ "SIX": {}
 }

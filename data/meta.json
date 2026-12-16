@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-16",
  "trackingSince": "2026-12-02",
- "fdaListCurrentAsOf": "2026-09-04",
- "fdaListLatestDecision": "2026-06-29",
- "fdaListCount": 1614,
- "candidateCount": 78,
- "openfdaExport": "2026-12-07",
- "openfda510kLatestDecision": "2026-11-29",
- "recallExport": "2026-12-08",
+ "fdaListCurrentAsOf": "2026-12-09",
+ "fdaListLatestDecision": "2026-09-30",
+ "fdaListCount": 1709,
+ "candidateCount": 29,
+ "openfdaExport": "2026-12-14",
+ "openfda510kLatestDecision": "2026-12-05",
+ "recallExport": "2026-12-15",
  "denseCodes": [
   "MYN",
   "OEB",
@@ -36,7 +36,10 @@
   "QUO",
   "QWO",
   "QYE",
+  "QZF",
+  "QZW",
   "SAO",
+  "SAT",
   "SDJ"
  ]
 }
