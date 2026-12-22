@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-22",
  "trackingSince": "2026-12-02",
  "fdaListCurrentAsOf": "2026-12-09",
  "fdaListLatestDecision": "2026-09-30",
  "fdaListCount": 1709,
- "candidateCount": 29,
- "openfdaExport": "2026-12-14",
- "openfda510kLatestDecision": "2026-12-05",
- "recallExport": "2026-12-15",
+ "candidateCount": 38,
+ "openfdaExport": "2026-12-21",
+ "openfda510kLatestDecision": "2026-12-13",
+ "recallExport": "2026-12-21",
  "denseCodes": [
   "MYN",
   "OEB",
